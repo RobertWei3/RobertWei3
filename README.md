@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Robert (Yufan) Wei 👋
 
-<!--
-**RobertWei3/RobertWei3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Engineer building agentic systems and RAG pipelines that people actually use.
+Currently open to **AI/ML Engineer / Forward Deployed Engineer** roles · open to relocation across the U.S.
 
-Here are some ideas to get you started:
+**What I've built**
+- 🤖 **MotoRad America**: agentic contract-renewal system that screens ~300 contracts/week;
+  manual review went from ~1 week to ~2 hours
+- 🛡️ **Siemens**: Supervisor-Worker agent for cybersecurity analysis (−70% manual intervention);
+  production RAG for 200+ companies (−35% recommendation time)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** Python · LLMs · RAG · vector search · tool calling · async workflows · Haystack · FAISS · Qdrant · Chroma
+
+💻 `ssh hi.robertwei.com` · [LinkedIn](https://www.linkedin.com/in/yufan-wei/) · yufanwei073@gmail.com
